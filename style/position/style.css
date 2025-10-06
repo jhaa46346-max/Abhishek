@@ -1,0 +1,35 @@
+*{
+    height: 1000vh;
+}
+
+.boxes{
+    width:400px;
+    height:400px;
+    background-color: deepskyblue;
+    margin: 100px auto;
+}
+.box{
+    width: 100px;
+    height: 100px;
+}
+.red{
+    background-color: red;
+    position: relative;
+    left: 150px
+}
+.yellow{
+    background-color: yellow;
+    position: absolute;
+    left: 150px
+}
+.green{
+    background-color: green;
+    position: fixed;
+    right: 50px;
+    bottom: 20px;
+}
+.blue{
+    background-color: blue;
+    position: sticky;
+    top: 100px;
+}

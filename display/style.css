@@ -1,0 +1,25 @@
+/*a{
+    display: block;
+    width: 200px;
+    height: 200px;
+    font-size: 100px;
+}*/
+
+nav{
+    border: 2px 
+    padding: 40px;
+}
+u1{
+    text-align: end;
+}
+li{
+    color:brown;
+    display: inline;
+    margin: 20px;
+    font-size:20px;
+    border:20px 
+    background-color: 
+}  
+li{
+    background-color: blanchedalmond;
+}

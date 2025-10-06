@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PageTurner Bookstore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>PageTurner</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Books</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#" class="search-icon">🔍</a>
+                <a href="#" class="cart-icon">🛒</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Discover Your Next Favorite Book</h2>
+                <p>Explore our curated collection of bestsellers, classics, and hidden gems</p>
+                <a href="#featured" class="btn btn-primary">Browse Collection</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://placeholder-image-service.onrender.com/image/400x500?prompt=Stack%20of%20beautiful%20hardcover%20books%20with%20colorful%20covers%20in%20a%20cozy%20bookstore%20setting&id=hero-book-image" alt="Stack of colorful hardcover books in a cozy bookstore setting">
+            </div>
+        </div>
+    </section>
+
+    <section id="featured" class="featured-books">
+        <div class="container">
+            <h2 class="section-title">Featured Books</h2>
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://placeholder-image-service.onrender.com/image/200x300?prompt=Bestselling%20fiction%20novel%20cover%20with%20dramatic%20typography%20and%20mysterious%20artwork&id=featured-book-1" alt="Bestselling fiction novel with dramatic cover design">
+                    </div>
+                    <div class="book-info">
+                        <h3>The Midnight Library</h3>
+                        <p class="author">Matt Haig</p>
+                        <p class="price">$18.99</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://placeholder-image-service.onrender.com/image/200x300?prompt=Historical%20fiction%20book%20cover%20with%20elegant%20typography%20and%20period%20artwork&id=featured-book-2" alt="Historical fiction novel with elegant cover design">
+                    </div>
+                    <div class="book-info">
+                        <h3>The Four Winds</h3>
+                        <p class="author">Kristin Hannah</p>
+                        <p class="price">$16.99</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://placeholder-image-service.onrender.com/image/200x300?prompt=Science%20fiction%20book%20cover%20with%20futuristic%20design%20and%20cosmic%20elements&id=featured-book-3" alt="Science fiction novel with futuristic cosmic cover">
+                    </div>
+                    <div class="book-info">
+                        <h3>Project Hail Mary</h3>
+                        <p class="author">Andy Weir</p>
+                        <p class="price">$19.99</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://placeholder-image-service.onrender.com/image/200x300?prompt=Mystery%20thriller%20book%20cover%20with%20dark%20atmosphere%20and%20suspenseful%20imagery&id=featured-book-4" alt="Mystery thriller with dark suspenseful cover design">
+                    </div>
+                    <div class="book-info">
+                        <h3>The Silent Patient</h3>
+                        <p class="author">Alex Michaelides</p>
+                        <p class="price">$15.99</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Browse Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <h3>Fiction</h3>
+                    <p>Explore imaginative stories and novels</p>
+                    <a href="#" class="category-link">View Collection →</a>
+                </div>
+                <div class="category-card">
+                    <h3>Non-Fiction</h3>
+                    <p>Discover real stories and factual works</p>
+                    <a href="#" class="category-link">View Collection →</a>
+                </div>
+                <div class="category-card">
+                    <h3>Children's</h3>
+                    <p>Books for young readers of all ages</p>
+                    <a href="#" class="category-link">View Collection →</a>
+                </div>
+                <div class="category-card">
+                    <h3>Science Fiction</h3>
+                    <p>Journey to futuristic worlds</p>
+                    <a href="#" class="category-link">View Collection →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to our newsletter for new releases and exclusive offers</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PageTurner</h3>
+                    <p>Your destination for great books and reading inspiration.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Fiction</a></li>
+                        <li><a href="#">Non-Fiction</a></li>
+                        <li><a href="#">Children's Books</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 PageTurner Bookstore. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
